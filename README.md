@@ -1,6 +1,8 @@
 # Advenire Global website
 
-A dependency-free, responsive landing page for Advenire Global Private Limited. The content follows the supplied brand overview. The four named ventures are presented as a proposed core portfolio, and forward-looking ideas are written as ambitions rather than established operations.
+A dependency-free, responsive website for Advenire Global Private Limited. The content follows the supplied brand overview. The four named ventures are presented as a proposed core portfolio, and forward-looking ideas are written as ambitions rather than established operations.
+
+The About Us, Our Vision, and Contact Us pages are separate HTML pages. The directors' names were cross-checked against [The Company Check](https://www.thecompanycheck.com/people/advenire-global-private-limited/U79110KL2026PTC105479) and [Company Seekers](https://www.companyseekers.com/company/advenire-global-private-limited/U79110KL2026PTC105479). The Contact Us address matches the supplied Udyam registration certificate and the public company listing.
 
 ## Run locally
 

@@ -99,7 +99,7 @@ document.querySelector('.header-brand').addEventListener('click', () => {
 });
 
 function updateHeader() {
-  const onHero = window.scrollY < opening.offsetHeight - 64;
+  const onHero = opening && window.scrollY < opening.offsetHeight - 64;
   header.classList.toggle('on-hero', onHero);
   header.classList.toggle('is-scrolled', !onHero);
 }
