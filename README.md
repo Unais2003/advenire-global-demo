@@ -8,7 +8,7 @@ The About Us, Our Vision, and Contact Us pages are separate HTML pages. The dire
 
 From this directory, run `python3 -m http.server 8000` and open `http://localhost:8000`.
 
-The design draws on the editorial spacing, restrained navigation, and image-led presentation of [tulah.life](https://tulah.life), while using Advenire's own palette, logos, and content. The travel and property photographs are illustrative; they do not depict Advenire properties or operations.
+The site uses Advenire's palette, logos, and content. The travel and property photographs are illustrative; they do not depict Advenire properties or operations.
 
 ## Photography
 
