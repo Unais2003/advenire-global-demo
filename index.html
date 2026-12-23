@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fffcfa" />
+    <meta name="description" content="Advenire Global brings travel, hospitality and innovation together to create meaningful experiences beyond destinations." />
+    <title>Advenire Global — Beyond Destinations</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="assets/real-eye.jpg" as="image" />
+    <link rel="stylesheet" href="styles.css?v=2" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header on-hero" id="site-header">
+      <button class="header-menu" id="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false">Menu</button>
+      <a class="header-brand" href="#top" aria-label="Advenire Global, back to top">
+        <img class="logo-dark" src="assets/advenire-emerald.svg" alt="Advenire" width="94" height="23" />
+        <img class="logo-light" src="assets/advenire-ivory.svg" alt="" width="94" height="23" />
+      </a>
+      <div class="header-actions">
+        <button class="header-search" id="search-toggle" type="button" aria-controls="search-panel" aria-expanded="false"><span class="search-icon" aria-hidden="true"></span> Search</button>
+        <a class="header-enquire" href="mailto:advenireglobal@gmail.com?subject=Enquiry%20for%20Advenire%20Global">Enquire</a>
+      </div>
+    </header>
+
+    <nav class="site-menu" id="site-menu" aria-label="Main navigation" aria-hidden="true" inert>
+      <button class="menu-close" id="menu-close" type="button" aria-label="Close menu">×</button>
+      <div class="menu-links">
+        <a href="#top">Home</a>
+        <a href="#about">About us</a>
+        <a href="#approach">Our approach</a>
+        <a href="#sectors">Areas of focus</a>
+        <a href="#ventures">Ventures</a>
+        <a href="#vision">Our vision</a>
+        <a href="mailto:advenireglobal@gmail.com?subject=Enquiry%20for%20Advenire%20Global">Contact us</a>
+      </div>
+    </nav>
+
+    <div class="search-panel" id="search-panel" aria-hidden="true" inert>
+      <div class="search-panel-inner">
+        <label for="site-search">Search Advenire</label>
+        <input id="site-search" type="search" placeholder="What are you looking for?" autocomplete="off" />
+        <button class="search-close" id="search-close" type="button" aria-label="Close search">×</button>
+        <p class="search-hint">Explore the site</p>
+        <div class="search-results" id="search-results">
+          <a href="#about" data-terms="about company advenire global philosophy">About Advenire</a>
+          <a href="#approach" data-terms="approach experience travel discover explore">Our approach</a>
+          <a href="#sectors" data-terms="travel tourism hospitality technology innovation partnerships sectors">Areas of focus</a>
+          <a href="#ventures" data-terms="ventures findmyhomestays adventure travel planners property management leaflet homestay resort">Our ventures</a>
+          <a href="#vision" data-terms="vision future sustainability global partnerships">Our vision</a>
+        </div>
+        <p class="no-results" id="no-results" hidden>No matching sections found.</p>
+      </div>
+    </div>
+
+    <main id="main">
+      <section class="opening-film" id="top" aria-label="The world of Advenire">
+        <img class="film-frame film-eye" src="assets/real-eye.jpg" alt="Close-up of a brown eye in warm sunlight" fetchpriority="high" />
+        <img class="film-frame film-touch" src="assets/real-forest-hand.jpg" alt="" aria-hidden="true" />
+        <span class="visually-hidden">Advenire Global — Beyond Destinations.</span>
+      </section>
+
+      <section class="intro editorial-section" id="about" aria-labelledby="intro-heading">
+        <p class="eyebrow">Beyond Destinations.</p>
+        <h1 id="intro-heading">At Advenire, we believe travel is shaped by the people, places and cultures we encounter. We are developing ventures across travel, hospitality and technology to make those connections more meaningful.</h1>
+        <a class="pill-button" href="#approach">Discover</a>
+      </section>
+
+      <section class="image-feature" aria-labelledby="feature-heading">
+        <img src="assets/real-pool-resort.jpg" alt="A swimming pool and villas surrounded by tropical greenery" loading="lazy" />
+        <div class="image-feature-shade"></div>
+        <div class="feature-content">
+          <h2 id="feature-heading">Journeys that go<br />beyond the expected</h2>
+          <p>Travel is more rewarding when discovery, local culture and human connection are part of the experience.</p>
+          <a class="pill-button pill-button-light" href="#ventures">Explore our ventures</a>
+        </div>
+      </section>
+
+      <section class="approach editorial-section" id="approach" aria-labelledby="approach-heading">
+        <h2 id="approach-heading">Our approach</h2>
+        <p>Each venture focuses on one part of the journey: finding stays, planning experiences, supporting owners or creating retreats. Advenire provides the vision that connects them.</p>
+        <a class="pill-button" href="#sectors">Learn more</a>
+        <div class="approach-visual">
+          <img src="assets/real-modern-house.jpg" alt="A house surrounded by tropical trees" loading="lazy" />
+          <span>Discover</span>
+        </div>
+        <div class="approach-steps" aria-label="Discover, explore, operate and experience">
+          <span>Discover</span><span>Explore</span><span>Operate</span><span>Experience</span>
+        </div>
+      </section>
+
+      <section class="landscape-statement" aria-labelledby="landscape-heading">
+        <img src="assets/real-kerala-mist.jpg" alt="Misty tea plantations in Munnar, Kerala" loading="lazy" />
+        <div class="landscape-shade"></div>
+        <div>
+          <p class="eyebrow">Beyond destinations</p>
+          <h2 id="landscape-heading">A place becomes memorable through the people we meet, the cultures we encounter and the moments we carry home.</h2>
+        </div>
+      </section>
+
+      <section class="sectors editorial-section" id="sectors" aria-labelledby="sectors-heading">
+        <h2 id="sectors-heading">Ways we create</h2>
+        <p>Five areas guide the businesses and partnerships Advenire aims to build.</p>
+        <div class="sector-grid">
+          <article><h3>Travel &amp;<br />Tourism</h3><span class="plus">+</span><p>Journeys built around discovery, culture, nature and the unexpected.</p></article>
+          <article><h3>Hospitality</h3><span class="plus">+</span><p>Distinctive stays and thoughtful experiences for guests.</p></article>
+          <article><h3>Travel<br />Technology</h3><span class="plus">+</span><p>Digital ideas that make discovery and hospitality more connected.</p></article>
+          <article><h3>Digital<br />Innovation</h3><span class="plus">+</span><p>New possibilities for how travel businesses grow and evolve.</p></article>
+          <article><h3>Global<br />Partnerships</h3><span class="plus">+</span><p>Collaborations that bring independent ideas into a shared future.</p></article>
+        </div>
+      </section>
+
+      <section class="ventures editorial-section" id="ventures" aria-labelledby="ventures-heading">
+        <p class="eyebrow">Our ventures</p>
+        <h2 id="ventures-heading">Distinctly Advenire</h2>
+        <p>These four ventures form Advenire's proposed core portfolio. Each focuses on a distinct part of travel and hospitality.</p>
+        <div class="venture-cards">
+          <article class="venture-card"><img src="assets/real-modern-house.jpg" alt="A tropical house framed by trees" loading="lazy" /><h3>FindMyHomestays</h3><p>Accommodation discovery focused on independent stays and local hosts.</p></article>
+          <article class="venture-card"><img src="assets/real-kerala-mist.jpg" alt="Clouds above tea plantations in Kerala" loading="lazy" /><h3>Adventure Travel Planners</h3><p>Personalized journeys shaped by culture, landscapes and adventure.</p></article>
+          <article class="venture-card"><img src="assets/real-forest-resort.jpg" alt="A resort building among tropical trees" loading="lazy" /><h3>Property Management</h3><p>Hospitality operations and business support for property owners.</p></article>
+          <article class="venture-card"><img src="assets/real-tropical-villa.jpg" alt="A tropical villa with a private pool" loading="lazy" /><h3>Leaflet <small>by Advenire</small></h3><p>Resorts, retreats and staycations where the stay is part of the experience.</p></article>
+        </div>
+      </section>
+
+      <section class="closing-visual" id="vision" aria-labelledby="vision-heading">
+        <img src="assets/real-coastal-resort.jpg" alt="A tropical resort beside a calm coastline" loading="lazy" />
+        <div class="closing-shade"></div>
+        <div>
+          <p class="eyebrow">The Advenire vision</p>
+          <h2 id="vision-heading">A connected travel and hospitality ecosystem where innovation supports authentic experiences.</h2>
+          <a class="pill-button pill-button-light" href="mailto:advenireglobal@gmail.com?subject=Enquiry%20for%20Advenire%20Global">Enquire</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-contact">
+        <h2>Connect with Advenire</h2>
+        <p>For collaborations, partnerships and enquiries, contact our team.</p>
+        <a class="pill-button" href="mailto:advenireglobal@gmail.com?subject=Enquiry%20for%20Advenire%20Global">Get in touch</a>
+      </div>
+      <div class="footer-links">
+        <div><a href="#about">About us</a><a href="#approach">Our approach</a><a href="#sectors">Areas of focus</a></div>
+        <div><a href="#ventures">Our ventures</a><a href="#vision">Our vision</a><a href="mailto:advenireglobal@gmail.com">Contact us</a></div>
+        <div><a href="mailto:advenireglobal@gmail.com">advenireglobal@gmail.com</a><a href="#top">Back to top ↑</a></div>
+      </div>
+      <img class="footer-logo" src="assets/advenire-global-emerald.svg" alt="Advenire Global" width="250" height="79" loading="lazy" />
+      <div class="footer-bottom"><span>© <span id="year">2026</span> Advenire Global Private Limited</span><span>Illustrative photography · Beyond Destinations.</span></div>
+    </footer>
+  </body>
+</html>
