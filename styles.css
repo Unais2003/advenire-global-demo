@@ -90,13 +90,12 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 .feature-content p { max-width: 440px; margin: 0 auto 61px; font-size: 16px; line-height: 1.2; }
 
 .approach { padding: 145px 20px 125px; background: var(--paper); }
-.approach h2, .sectors h2, .ventures h2 { margin-bottom: 18px; font-size: 30px; line-height: 1.2; letter-spacing: -.03em; }
-.approach > p, .sectors > p, .ventures > p:not(.eyebrow) { max-width: 660px; margin: 0 auto 42px; font-size: 16px; line-height: 1.3; }
+.approach h2, .sectors h2 { margin-bottom: 18px; font-size: 30px; line-height: 1.2; letter-spacing: -.03em; }
+.approach > p, .sectors > p { max-width: 660px; margin: 0 auto 42px; font-size: 16px; line-height: 1.3; }
 .approach-visual { position: relative; width: min(700px, 100%); height: 470px; margin: 80px auto 0; overflow: hidden; background: #887b69; }
 .approach-visual::after { position: absolute; inset: 0; background: rgba(0,0,0,.20); content: ""; }
 .approach-visual img { width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
 .approach-visual > span { position: absolute; z-index: 1; top: 50%; left: 50%; color: white; font-size: 13px; letter-spacing: .13em; text-transform: uppercase; transform: translate(-50%,-50%); }
-.approach-steps { display: flex; justify-content: space-between; gap: 12px; width: min(700px, 100%); margin: 25px auto 0; color: var(--muted); font-size: 11px; letter-spacing: .13em; text-transform: uppercase; }
 
 .landscape-statement, .closing-visual { position: relative; display: grid; place-items: center; min-height: 650px; overflow: hidden; color: white; text-align: center; background: var(--emerald); }
 .landscape-statement > img, .landscape-shade, .closing-visual > img, .closing-shade { position: absolute; inset: 0; width: 100%; height: 100%; }
@@ -116,17 +115,10 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 .sector-grid .plus { display: block; margin-bottom: 26px; font-size: 19px; line-height: 1; }
 .sector-grid p { margin: 0; font-size: 16px; line-height: 1.38; }
 
-.ventures { padding: 150px 20px 145px; border-top: 1px solid var(--line); background: var(--paper); }
-.ventures .eyebrow { margin-bottom: 35px; }
-.ventures > p:not(.eyebrow) { margin-bottom: 75px; }
-.venture-cards { display: grid; grid-auto-columns: minmax(0, 265px); grid-auto-flow: column; gap: 65px; width: min(925px, 100%); margin: auto; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; text-align: left; }
-.venture-card { scroll-snap-align: start; padding-bottom: 10px; }
-.venture-card img { width: 100%; height: 340px; object-fit: cover; }
-.venture-status { display: block; margin-top: 18px; color: var(--emerald); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; }
-.venture-card h3 { margin: 18px 0 9px; font-size: 25px; line-height: 1.06; }
-.venture-status + h3 { margin-top: 10px; }
-.venture-card h3 small { font-size: .6em; }
-.venture-card p { margin: 0; font-size: 14px; line-height: 1.45; }
+.ventures { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 560px; padding: 130px 24px; color: var(--paper); background: var(--emerald); }
+.ventures .eyebrow { margin-bottom: 42px; }
+.ventures h2 { max-width: 880px; margin-bottom: 30px; font-size: clamp(44px, 6vw, 82px); line-height: 1.05; letter-spacing: -.04em; }
+.ventures > p:not(.eyebrow) { max-width: 620px; margin: 0; font-size: 17px; line-height: 1.45; }
 
 .closing-visual { min-height: 670px; }
 .closing-visual > img { object-position: center; }
@@ -175,7 +167,6 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
   .header-actions { gap: 24px; }
   .sector-grid { grid-template-columns: repeat(3, 1fr); row-gap: 55px; }
   .sector-grid article:nth-child(3) { border-right: 0; }
-  .venture-cards { grid-auto-columns: minmax(0, 38%); gap: 28px; }
   .interior-detail { gap: 35px; }
 }
 
@@ -200,10 +191,9 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
   .feature-content h2 { font-size: 27px; }
   .feature-content p { font-size: 14px; }
   .approach { padding: 115px 20px 100px; }
-  .approach h2, .sectors h2, .ventures h2 { font-size: 28px; }
-  .approach > p, .sectors > p, .ventures > p:not(.eyebrow) { font-size: 14px; }
+  .approach h2, .sectors h2 { font-size: 28px; }
+  .approach > p, .sectors > p { font-size: 14px; }
   .approach-visual { height: 400px; margin-top: 65px; }
-  .approach-steps { flex-wrap: wrap; justify-content: center; gap: 12px 22px; }
   .landscape-statement, .closing-visual { min-height: 600px; }
   .landscape-statement h2, .closing-visual h2 { font-size: 27px; }
   .sectors { padding: 110px 20px 125px; }
@@ -214,9 +204,9 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
   .sector-grid article:nth-child(even), .sector-grid article:last-child { border-right: 0; }
   .sector-grid h3 { min-height: 66px; font-size: 22px; }
   .sector-grid p { font-size: 13px; }
-  .ventures { padding: 120px 20px; }
-  .venture-cards { grid-auto-columns: 78%; gap: 18px; }
-  .venture-card img { height: 360px; }
+  .ventures { min-height: 470px; padding: 100px 24px; }
+  .ventures h2 { font-size: clamp(42px, 12vw, 62px); }
+  .ventures > p:not(.eyebrow) { font-size: 15px; }
   .footer-links { grid-template-columns: repeat(2, 1fr); row-gap: 45px; }
   .footer-links > div:last-child { grid-column: 1 / -1; }
   .footer-bottom { flex-direction: column; }
