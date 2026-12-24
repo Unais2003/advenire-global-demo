@@ -162,7 +162,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 .footer-links a { font: 19px var(--serif); }
 .footer-links a:hover { text-decoration: underline; }
 .footer-logo { width: 250px; height: auto; margin: 0 auto 65px; }
-.footer-bottom { display: flex; justify-content: space-between; gap: 20px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; }
+.footer-bottom { font: italic 12px/1.4 var(--serif); text-align: center; }
 
 @media (max-width: 800px) {
   .site-header { padding: 0 22px; }
@@ -211,7 +211,6 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
   .ventures > p:not(.eyebrow) { font-size: 15px; }
   .footer-links { grid-template-columns: repeat(2, 1fr); row-gap: 45px; }
   .footer-links > div:last-child { grid-column: 1 / -1; }
-  .footer-bottom { flex-direction: column; }
   .interior-hero { height: 70svh; min-height: 440px; }
   .interior-hero h1 { font-size: 45px; }
   .interior-intro { padding: 100px 24px 105px; }
