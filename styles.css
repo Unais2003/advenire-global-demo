@@ -95,7 +95,9 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 .approach-visual { position: relative; width: min(700px, 100%); height: 470px; margin: 80px auto 0; overflow: hidden; background: #887b69; }
 .approach-visual::after { position: absolute; inset: 0; background: rgba(0,0,0,.20); content: ""; }
 .approach-visual img { width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
-.approach-visual > span { position: absolute; z-index: 1; top: 50%; left: 50%; color: white; font-size: 13px; letter-spacing: .13em; text-transform: uppercase; transform: translate(-50%,-50%); }
+.approach-words { position: absolute; z-index: 1; inset: 0; display: grid; place-items: center; color: white; font-size: clamp(16px, 2vw, 22px); letter-spacing: .14em; text-transform: uppercase; }
+.approach-word { grid-area: 1 / 1; opacity: 0; transform: translateY(12px); transition: opacity .55s ease, transform .55s ease; }
+.approach-word.is-active { opacity: 1; transform: none; }
 
 .landscape-statement, .closing-visual { position: relative; display: grid; place-items: center; min-height: 650px; overflow: hidden; color: white; text-align: center; background: var(--emerald); }
 .landscape-statement > img, .landscape-shade, .closing-visual > img, .closing-shade { position: absolute; inset: 0; width: 100%; height: 100%; }
