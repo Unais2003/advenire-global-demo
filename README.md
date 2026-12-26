@@ -12,7 +12,7 @@ The site uses Advenire's palette, logos, and content. The travel and property ph
 
 ## Photography
 
-The photographs are used under the [Unsplash License](https://unsplash.com/license). Credit and original source pages:
+The site serves responsive WebP copies of the original photographs. The originals are used under the [Unsplash License](https://unsplash.com/license). Credit and original source pages:
 
 | File | Photographer | Original photograph |
 | --- | --- | --- |
