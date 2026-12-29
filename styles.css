@@ -62,10 +62,12 @@ button { cursor: pointer; }
 .opening-film { position: relative; height: 100svh; min-height: 580px; overflow: hidden; background: #261b17; }
 .opening-film::after { position: absolute; inset: 0 0 auto; height: 130px; background: linear-gradient(rgba(0,0,0,.32), transparent); content: ""; pointer-events: none; }
 .film-frame { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
-.film-eye { animation: eye-sequence 20s infinite, film-drift 20s ease-in-out infinite alternate; }
-.film-touch { opacity: 0; animation: touch-sequence 20s infinite, film-drift 20s ease-in-out infinite alternate-reverse; }
-@keyframes eye-sequence { 0%, 42% { opacity: 1; } 50%, 92% { opacity: 0; } 100% { opacity: 1; } }
-@keyframes touch-sequence { 0%, 42% { opacity: 0; } 50%, 92% { opacity: 1; } 100% { opacity: 0; } }
+.film-coast { animation: coast-sequence 24s infinite, film-drift 24s ease-in-out infinite alternate; }
+.film-eye { opacity: 0; animation: eye-sequence 24s infinite, film-drift 24s ease-in-out infinite alternate-reverse; }
+.film-touch { opacity: 0; animation: touch-sequence 24s infinite, film-drift 24s ease-in-out infinite alternate; }
+@keyframes coast-sequence { 0%, 28% { opacity: 1; } 33%, 95% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes eye-sequence { 0%, 28% { opacity: 0; } 33%, 61% { opacity: 1; } 66%, 100% { opacity: 0; } }
+@keyframes touch-sequence { 0%, 61% { opacity: 0; } 66%, 95% { opacity: 1; } 100% { opacity: 0; } }
 @keyframes film-drift { from { transform: scale(1); } to { transform: scale(1.055); } }
 
 .editorial-section { text-align: center; }
@@ -228,6 +230,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
-  .film-eye { opacity: 1; }
+  .film-coast { opacity: 1; }
+  .film-eye { opacity: 0; }
   .film-touch { opacity: 0; }
 }

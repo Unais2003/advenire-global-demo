@@ -17,6 +17,7 @@ The site serves responsive WebP copies of the original photographs. The original
 | File | Photographer | Original photograph |
 | --- | --- | --- |
 | `real-eye.jpg` | Adwaid Nk | [Close up of a brown eye with sunlight](https://unsplash.com/photos/close-up-of-a-brown-eye-with-sunlight-FcVlRJJ-n34) |
+| `real-kozhikode-coast-*.webp` | Arun Geetha Viswanathan | [People on the Kozhikode coast](https://unsplash.com/photos/people-standing-on-rocky-shore-during-daytime-imsRliljL58) |
 | `real-forest-hand.jpg` | Liana S | [A hand reaching out in a dark forest](https://unsplash.com/photos/a-hand-reaching-out-in-a-dark-forest-Qear8wxQlT8) |
 | `real-pool-resort.jpg` | Antonio Araujo | [An aerial view of a pool surrounded by trees](https://unsplash.com/photos/an-aerial-view-of-a-pool-surrounded-by-trees-MJhkBfPl1DQ) |
 | `real-modern-house.jpg` | You Le | [Modern house nestled among lush green tropical trees](https://unsplash.com/photos/modern-house-nestled-among-lush-green-tropical-trees-I7fSJgJh3w8) |
