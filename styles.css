@@ -63,10 +63,10 @@ button { cursor: pointer; }
 .opening-film::after { position: absolute; inset: 0 0 auto; height: 130px; background: linear-gradient(rgba(0,0,0,.32), transparent); content: ""; pointer-events: none; }
 .film-frame { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
 .film-coast { animation: coast-sequence 24s infinite, film-drift 24s ease-in-out infinite alternate; }
-.film-eye { opacity: 0; animation: eye-sequence 24s infinite, film-drift 24s ease-in-out infinite alternate-reverse; }
+.film-backwaters { opacity: 0; animation: backwaters-sequence 24s infinite, film-drift 24s ease-in-out infinite alternate-reverse; }
 .film-touch { opacity: 0; animation: touch-sequence 24s infinite, film-drift 24s ease-in-out infinite alternate; }
 @keyframes coast-sequence { 0%, 28% { opacity: 1; } 33%, 95% { opacity: 0; } 100% { opacity: 1; } }
-@keyframes eye-sequence { 0%, 28% { opacity: 0; } 33%, 61% { opacity: 1; } 66%, 100% { opacity: 0; } }
+@keyframes backwaters-sequence { 0%, 28% { opacity: 0; } 33%, 61% { opacity: 1; } 66%, 100% { opacity: 0; } }
 @keyframes touch-sequence { 0%, 61% { opacity: 0; } 66%, 95% { opacity: 1; } 100% { opacity: 0; } }
 @keyframes film-drift { from { transform: scale(1); } to { transform: scale(1.055); } }
 
@@ -186,7 +186,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
   .search-panel { padding: 92px 24px 45px; }
   .search-panel input { font-size: 24px; }
   .opening-film { min-height: 0; }
-  .film-eye { object-position: 53% center; }
+  .film-backwaters { object-position: 65% center; }
   .intro { min-height: 610px; padding: 125px 24px 85px; }
   .intro .eyebrow { margin-bottom: 43px; font-size: 11px; }
   .intro h1 { margin-bottom: 50px; font-size: 25px; line-height: 1.18; }
@@ -231,6 +231,6 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
   .film-coast { opacity: 1; }
-  .film-eye { opacity: 0; }
+  .film-backwaters { opacity: 0; }
   .film-touch { opacity: 0; }
 }
